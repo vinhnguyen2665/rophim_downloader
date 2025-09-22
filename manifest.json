@@ -1,0 +1,21 @@
+{
+    "manifest_version": 3,
+    "name": "RoPhim Downloader",
+    "version": "1.0",
+    "description": "Theo dõi request/response giống tab Network",
+    "permissions": [
+        "webRequest",
+        "storage",
+        "tabs"
+    ],
+    "host_permissions": [
+        "<all_urls>"
+    ],
+    "background": {
+        "service_worker": "background.js"
+    },
+    "action": {
+        "default_popup": "popup.html",
+        "default_title": "Network Logger"
+    }
+}
